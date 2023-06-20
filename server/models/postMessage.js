@@ -12,14 +12,18 @@ const postSchema =mongoose.Schema({
         type: [String],
         default:[]
     },
-//     createdAt:{
-//         type:Date,
-//         default:new Date()
-//     },
-    created:{
-    type: mongoose.Schema.Types.ObjectId,
-    ref:'User'
-},
+    comments:{
+        type:[String],
+        default:[]
+    },
+    createdAt:{
+        type:Date,
+        default:new Date()
+    },
+    // created:{
+    // type: mongoose.Schema.Types.ObjectId,
+    // ref:'User'
+// },
 },{timestamps: true});
 const postMessage =mongoose.model('postMessage',postSchema);
 
