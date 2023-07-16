@@ -1,3 +1,5 @@
 /server/node_modules
 /server/.env
 /client/node_modules
+/client/README.md
+/client/.gitignore
