@@ -40,3 +40,19 @@ export const signup = async (req,res)=>{
     }
 
 };
+
+export const getUsers = async (req, res) => {
+    try {
+        const searchQuery = req.query.search || '';
+        const searchRegex = new RegExp(searchQuery, 'i');
+        const users = await User.find({
+            $or: [{ name: searchRegex }, { email: searchRegex }],
+        }).select('_id name email id');
+
+        const filteredUsers = users.filter((user) => String(user._id) !== String(req.userId) && String(user.id) !== String(req.userId));
+
+        res.status(200).json(filteredUsers);
+    } catch (error) {
+        res.status(500).json({ message: 'Unable to fetch users' });
+    }
+};

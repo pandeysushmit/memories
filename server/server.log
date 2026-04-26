@@ -1,0 +1,106 @@
+
+> server@1.0.0 start
+> nodemon index.js
+
+[33m[nodemon] 2.0.20[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,json[39m
+[32m[nodemon] starting `node index.js`[39m
+Server running on :5000
+TokenExpiredError: jwt expired
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:101:10)
+    at getUserIdFromToken (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/utils/auth.js:15:29)
+    at auth (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/middleware/auth.js:5:22)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:144:13)
+    at Route.dispatch (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:114:3)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\index.js:284:15 {
+  expiredAt: 2026-04-26T13:06:41.000Z
+}
+TokenExpiredError: jwt expired
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:101:10)
+    at getUserIdFromToken (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/utils/auth.js:15:29)
+    at auth (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/middleware/auth.js:5:22)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:144:13)
+    at Route.dispatch (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:114:3)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\index.js:284:15 {
+  expiredAt: 2026-04-26T13:06:41.000Z
+}
+TokenExpiredError: jwt expired
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:101:10)
+    at getUserIdFromToken (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/utils/auth.js:15:29)
+    at auth (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/middleware/auth.js:5:22)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:144:13)
+    at Route.dispatch (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:114:3)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\index.js:284:15 {
+  expiredAt: 2026-04-26T13:06:41.000Z
+}
+TokenExpiredError: jwt expired
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:101:10)
+    at getUserIdFromToken (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/utils/auth.js:15:29)
+    at auth (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/middleware/auth.js:5:22)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:144:13)
+    at Route.dispatch (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:114:3)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\index.js:284:15 {
+  expiredAt: 2026-04-26T13:06:41.000Z
+}
+TokenExpiredError: jwt expired
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:101:10)
+    at getUserIdFromToken (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/utils/auth.js:15:29)
+    at auth (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/middleware/auth.js:5:22)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:144:13)
+    at Route.dispatch (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:114:3)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\index.js:284:15 {
+  expiredAt: 2026-04-26T13:06:41.000Z
+}
+TokenExpiredError: jwt expired
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:190:21
+    at getSecret (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\jsonwebtoken\verify.js:101:10)
+    at getUserIdFromToken (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/utils/auth.js:15:29)
+    at auth (file:///C:/Users/pande/Desktop/Web%20Development/memories/server/middleware/auth.js:5:22)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:144:13)
+    at Route.dispatch (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\route.js:114:3)
+    at Layer.handle [as handle_request] (C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\pande\Desktop\Web Development\memories\server\node_modules\express\lib\router\index.js:284:15 {
+  expiredAt: 2026-04-26T13:06:41.000Z
+}
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+Server running on :5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+Server running on :5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+Server running on :5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+Server running on :5000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node index.js`[39m
+Server running on :5000
