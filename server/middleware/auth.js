@@ -21,7 +21,7 @@ const auth= async (req,res,next)=>{
             // console.log(decodedData);
             req.userId=decodedData?.sub;//if decodedData is not null then set req.userId to decodedData.sub sub is google id
         }
-        next();
+        next();//next is used to move to next middleware
 
     }catch(error){
         console.log(error);
