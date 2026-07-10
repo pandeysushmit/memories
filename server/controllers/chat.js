@@ -1,6 +1,7 @@
 import Conversation from '../models/conversation.js';
 import Message from '../models/message.js';
 import User from '../models/user.js';
+import { createNotification } from '../utils/notificationHelpers.js';
 
 let ioInstance = null;
 
@@ -53,6 +54,7 @@ const toConversationListItem = (conversation, currentUserId, otherUsersById) => 
       : null,
     lastMessage: conversation.lastMessage || null,
     updatedAt: conversation.updatedAt,
+    unreadCount: Number(conversation.unreadCounts?.get?.(currentUserId) || conversation.unreadCounts?.[currentUserId] || 0),
   };
 };
 
@@ -81,6 +83,7 @@ export const buildMessagePayload = async (messageDocument) => {
     sharedPost: message.sharedPost || null,
     createdAt: message.createdAt,
     readAt: message.readAt,
+    deliveredAt: message.deliveredAt,
     sender: sender
       ? {
           _id: sender._id,
@@ -141,6 +144,7 @@ export const persistMessage = async ({ senderId, recipientId, body, conversation
     body: trimmedBody || '',
     attachment: hasAttachment ? attachment : undefined,
     sharedPost: hasSharedPost ? sharedPost : undefined,
+    deliveredAt: new Date(),
   });
 
   const previewBody = getMessagePreview({
@@ -154,8 +158,25 @@ export const persistMessage = async ({ senderId, recipientId, body, conversation
     senderId: String(senderId),
     createdAt: message.createdAt,
   };
+  conversation.unreadCounts.set(String(senderId), 0);
+  conversation.unreadCounts.set(
+    String(recipientId),
+    Number(conversation.unreadCounts.get(String(recipientId)) || 0) + 1
+  );
   conversation.updatedAt = message.createdAt;
   await conversation.save();
+
+  await createNotification({
+    userId: recipientId,
+    actorId: senderId,
+    type: 'message',
+    entityType: 'conversation',
+    entityId: conversation._id,
+    metadata: {
+      preview: previewBody,
+      conversationId: String(conversation._id),
+    },
+  });
 
   return {
     conversation,
@@ -225,6 +246,28 @@ export const createConversation = async (req, res) => {
     });
   } catch (error) {
     return res.status(500).json({ message: 'Unable to create conversation' });
+  }
+};
+
+export const markConversationRead = async (req, res) => {
+  try {
+    const conversation = await Conversation.findById(req.params.conversationId);
+
+    if (!conversation || !conversation.participants.includes(String(req.userId))) {
+      return res.status(404).json({ message: 'Conversation not found' });
+    }
+
+    conversation.unreadCounts.set(String(req.userId), 0);
+    await conversation.save();
+
+    await Message.updateMany(
+      { conversationId: String(conversation._id), recipientId: String(req.userId), readAt: null },
+      { readAt: new Date() }
+    );
+
+    return res.status(200).json({ success: true });
+  } catch (error) {
+    return res.status(400).json({ message: 'Unable to mark conversation as read' });
   }
 };
 

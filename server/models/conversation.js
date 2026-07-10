@@ -12,6 +12,11 @@ const conversationSchema = mongoose.Schema(
       senderId: String,
       createdAt: Date,
     },
+    unreadCounts: {
+      type: Map,
+      of: Number,
+      default: {},
+    },
   },
   { timestamps: true }
 );
